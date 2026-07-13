@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>006208 成分股類股趨勢儀表板</title>
+  <meta name="description" content="006208（富邦台50）成分股，依自訂類股分類追蹤每週漲跌趨勢的儀表板" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+  <div class="viz-root">
+    <header class="hd">
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="切換深色／淺色模式"></button>
+      <p class="eyebrow">006208 富邦台50 · 成分股類股儀表板</p>
+      <h1></h1>
+      <div class="meta">
+        <span>資料期間 <b id="date-range"></b></span>
+        <span>比較基準 <b id="baseline"></b></span>
+      </div>
+      <div class="meta" style="margin-top:4px;">
+        <span id="holiday-note" style="color:var(--text-muted)"></span>
+      </div>
+    </header>
+
+    <div class="card">
+      <div class="headline-row" id="headline"></div>
+
+      <h2>八大分類週漲跌幅（成分股簡單平均）</h2>
+      <div class="chart" id="chart"></div>
+      <div class="axis-labels">
+        <span></span>
+        <div class="track-labels"><span>-12%</span><span>0</span><span>+12%</span></div>
+        <span></span>
+      </div>
+      <p class="note" id="chart-note"></p>
+    </div>
+
+    <div class="card">
+      <h2>各分類成分股明細（點擊展開）</h2>
+      <div id="sectors"></div>
+    </div>
+
+    <footer class="src" id="source-note"></footer>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
